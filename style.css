@@ -1,0 +1,40 @@
+
+body {
+  background: linear-gradient(120deg, #2193b0, #6dd5ed);
+  font-family: Arial, sans-serif;
+}
+
+.box {
+  background: white;
+  width: 320px;
+  padding: 25px;
+  margin: 120px auto;
+  border-radius: 10px;
+  text-align: center;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  padding: 10px 20px;
+  background: #2193b0;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #176b87;
+}
+
+.hidden {
+  display: none;
+}
+
+#msg {
+  color: red;
+}
